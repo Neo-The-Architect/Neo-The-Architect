@@ -1,8 +1,10 @@
-# Michael Ward — AI-Native Software Engineer
+# Michael Ward
 
-**Agent infrastructure · Reliable automation · Developer tooling**
+**Founder & Applied AI Systems Engineer at Efficient Labs**
 
-Founder of [Efficient Labs](https://efficientlabs.ai). I develop model-independent engineering workflows, API integrations, and self-hosted tools with an emphasis on reproducible tests, explicit permissions, and recoverable execution.
+AI agent infrastructure, context engineering, workflow automation, and API/MCP integrations.
+
+At [Efficient Labs](https://efficientlabs.ai), I build Python and TypeScript workflows and integrations that teams can troubleshoot and recover. I’m developing a practice in forward-deployed AI engineering, with an emphasis on understanding the team’s process and testing the outcome before release.
 
 ## Featured engineering projects
 
@@ -26,4 +28,4 @@ Associate degree in Information Technology — Cybersecurity, Keiser University.
 
 Open to remote AI engineering, automation, software reliability, and technical implementation opportunities.
 
-[GitHub projects](https://github.com/Neo-The-Architect?tab=repositories) · [Efficient Labs](https://efficientlabs.ai) · [LinkedIn](https://www.linkedin.com/in/michael-ward-jr-355765402)
+[GitHub projects](https://github.com/Neo-The-Architect?tab=repositories) · [Efficient Labs](https://efficientlabs.ai) · [LinkedIn](https://www.linkedin.com/in/michael-ward-355765402)
